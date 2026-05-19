@@ -7,7 +7,7 @@ beautifulsoup4==4.9.3
 chardet==4.0.0
 coc.py>=2
 nextcord>=2
-idna==3.1
+idna==3.15
 loguru==0.5.3
 multidict==5.1.0
 nest-asyncio==1.5.1
